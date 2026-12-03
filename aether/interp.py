@@ -197,7 +197,9 @@ class Interpreter:
 
     def binop(s, e, env):
         op = e["op"]
-        if op == "and": return truthy(s.eval(e["l"], env)) and truthy(s.eval(e["r"], env))
+        if op == "and":
+            l = s.eval(e["l"], env)
+            return s.eval(e["r"], env) if truthy(l) else l
         if op == "or":
             l = s.eval(e["l"], env); return l if truthy(l) else s.eval(e["r"], env)
         l = s.eval(e["l"], env); r = s.eval(e["r"], env)
