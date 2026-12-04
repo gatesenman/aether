@@ -5,7 +5,7 @@ KEYWORDS = {"module","import","entity","view","action","fn","let","var","return"
             "match","true","false","nil","and","or","not","try","catch","throw","type","spawn","await","flow","step","requires","ensures","invariant","test","example","allow"}
 TOKEN_RE = re.compile(r'''
  (?P<ws>[ \t\r\n]+)|(?P<comment>//[^\n]*)|
- (?P<num>\d+\.\d+|\d+)|(?P<str>"(?:\\.|[^"\\])*")|
+ (?P<num>\d+(?:\.\d+)?(?:[eE][+-]?\d+)?|\.\d+(?:[eE][+-]?\d+)?)|(?P<str>"(?:\\.|[^"\\])*")|
  (?P<id>[A-Za-z_\u4e00-\u9fff][A-Za-z0-9_\u4e00-\u9fff]*)|
  (?P<op>\|>|=>|->|==|!=|<=|>=|\+=|-=|[-+*/%<>=!(){}\[\],.:;?|])''', re.X)
 
@@ -23,7 +23,14 @@ def lex(src):
         m = TOKEN_RE.match(src, i)
         if not m: raise AeError("E001", f"unexpected character {src[i]!r}", line, i-ls+1)
         k = m.lastgroup; v = m.group()
-        if k == "num": toks.append(Tok("num", float(v) if "." in v else int(v), line, i-ls+1, i))
+        if k == "num":
+            if any(c in v for c in "eE."):
+                n = float(v)
+                # keep integer-valued scientific literals as ints so print(1e3) is 1000
+                if "e" in v.lower() and n.is_integer() and abs(n) <= 2**53: n = int(n)
+            else:
+                n = int(v)
+            toks.append(Tok("num", n, line, i-ls+1, i))
         elif k == "str": toks.append(Tok("str", _unesc(v[1:-1]), line, i-ls+1, i))
         elif k == "id": toks.append(Tok("kw" if v in KEYWORDS else "id", v, line, i-ls+1, i))
         elif k == "op": toks.append(Tok("op", v, line, i-ls+1, i))

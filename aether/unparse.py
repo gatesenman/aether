@@ -5,7 +5,10 @@ def ex(e):
     if k == "Num": return str(e["v"])
     if k == "Bool": return "true" if e["v"] else "false"
     if k == "Nil": return "nil"
-    if k == "Str": return '"' + "".join(p if isinstance(p, str) else "{" + ex(p) + "}" for p in e["parts"]) + '"'
+    if k == "Str":
+        def esc(part):
+            return part.replace("\\", "\\\\").replace('"', '\\"').replace("{", "\\{").replace("}", "\\}")
+        return '"' + "".join(esc(p) if isinstance(p, str) else "{" + ex(p) + "}" for p in e["parts"]) + '"'
     if k == "Name": return e["name"]
     if k == "List": return "[" + ", ".join(ex(x) for x in e["items"]) + "]"
     if k == "Record": return "{" + ", ".join(f"{a}: {ex(b)}" for a, b in e["fields"]) + "}"

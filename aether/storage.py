@@ -28,7 +28,11 @@ class Store:
                 v = rec[f]
                 if t == "Int" and isinstance(v, str): v = int(v or 0)
                 if t == "Float" and isinstance(v, str): v = float(v or 0)
-                if t == "Bool": v = 1 if v in (True, 1, "true", "on", "1") else 0
+                if t == "Bool":
+                    if isinstance(v, str):
+                        v = 1 if v.strip().lower() in ("true", "on", "1", "yes") else 0
+                    else:
+                        v = 1 if v in (True, 1) else 0
                 if isinstance(v, (list, dict)): v = json.dumps(v, ensure_ascii=False)
                 out[f] = v
         return out

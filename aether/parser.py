@@ -38,7 +38,7 @@ class Parser:
             j = t.pos + 1
             while s.src[j] != '"': j += 2 if s.src[j] == "\\" else 1
             return s.src[t.pos:j+1]
-        return str(t.val) if t.kind != "num" else re.match(r"\d+(\.\d+)?", s.src[t.pos:]).group()
+        return str(t.val) if t.kind != "num" else re.match(r"\d+(?:\.\d+)?(?:[eE][+-]?\d+)?|\.\d+(?:[eE][+-]?\d+)?", s.src[t.pos:]).group()
 
     def decl(s):
         t = s.peek()
