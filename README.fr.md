@@ -24,6 +24,8 @@ Les sources sont à la racine du dépôt. Ce dépôt ne contient pas d'installeu
 ./install.sh
 install.bat
 
+```
+
 ## Captures d'écran
 
 ![Aether IDE avec éditeur, aperçu en direct et assistant](docs/screenshots/v04-aether-ide.png)
@@ -56,7 +58,6 @@ install.bat
 
 Les sources sont à la racine du dépôt. Ce dépôt ne contient pas d'installeurs préconstruits. Les sources de l'assistant d'installation Windows sont dans [`installer/nsis/`](installer/nsis/) ; voir [源码说明.md](源码说明.md) et [instructions d'installation Windows](docs/windows-install.md).
 
-```bash
 
 ## Pile technique
 

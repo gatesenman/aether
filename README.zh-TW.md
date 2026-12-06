@@ -38,9 +38,8 @@ Aether 語言 — 人與智能體共用的編程語言、運行時與 IDE / A pr
 
 ## 安裝
 
-源碼位於倉庫根目錄。本倉庫不包含預編譯安裝包；Windows 圖形安裝嚮導源碼在 [`installer/nsis/`](installer/nsis/)，說明見 [源碼說明.md](源碼說明.md) 與 [Windows 安裝說明](docs/windows-install.md)。
+源碼位於倉庫根目錄。本倉庫不包含預編譯安裝包；Windows 圖形安裝嚮導源碼在 [`installer/nsis/`](installer/nsis/)，說明見 [源碼說明.md](源码说明.md) 與 [Windows 安裝說明](docs/windows-install.md)。
 
-```bash
 
 ## 技術棧
 

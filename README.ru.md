@@ -24,6 +24,8 @@
 ./install.sh
 install.bat
 
+```
+
 ## Снимки экрана
 
 ![Aether IDE: редактор, живой предпросмотр и ассистент](docs/screenshots/v04-aether-ide.png)
@@ -56,7 +58,6 @@ install.bat
 
 Исходный код в корне репозитория. В этом репозитории заранее собранных установщиков нет. Исходники мастера установки Windows находятся в [`installer/nsis/`](installer/nsis/); см. [源码说明.md](源码说明.md) и [инструкции по установке в Windows](docs/windows-install.md).
 
-```bash
 
 ## Технологии
 

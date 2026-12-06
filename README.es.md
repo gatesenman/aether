@@ -24,6 +24,8 @@ El código está en la raíz del repositorio. Este repositorio no incluye instal
 ./install.sh
 install.bat
 
+```
+
 ## Capturas de pantalla
 
 ![Aether IDE con editor, vista previa en vivo y asistente](docs/screenshots/v04-aether-ide.png)
@@ -56,7 +58,6 @@ install.bat
 
 El código está en la raíz del repositorio. Este repositorio no incluye instaladores precompilados. El código del asistente de instalación de Windows está en [`installer/nsis/`](installer/nsis/); véase [源码说明.md](源码说明.md) y [instrucciones de instalación de Windows](docs/windows-install.md).
 
-```bash
 
 ## Stack tecnológico
 

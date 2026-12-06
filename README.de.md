@@ -24,6 +24,8 @@ Der Quellcode liegt im Wurzelverzeichnis des Repositories. Dieses Repository ent
 ./install.sh
 install.bat
 
+```
+
 ## Screenshots
 
 ![Aether-IDE mit Editor, Live-Vorschau und Assistent](docs/screenshots/v04-aether-ide.png)
@@ -56,7 +58,6 @@ install.bat
 
 Der Quellcode liegt im Wurzelverzeichnis des Repositories. Dieses Repository enthält keine vorgefertigten Installer. Der Quellcode des Windows-Setup-Assistenten liegt in [`installer/nsis/`](installer/nsis/); siehe [源码说明.md](源码说明.md) und [Windows-Installationshinweise](docs/windows-install.md).
 
-```bash
 
 ## Technik
 

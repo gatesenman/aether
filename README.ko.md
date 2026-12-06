@@ -24,6 +24,8 @@
 ./install.sh
 install.bat
 
+```
+
 ## 스크린샷
 
 ![Aether IDE: 편집기, 실시간 미리보기, 어시스턴트](docs/screenshots/v04-aether-ide.png)
@@ -56,7 +58,6 @@ install.bat
 
 소스는 저장소 루트에 있습니다. 이 저장소에는 미리 빌드된 설치 프로그램이 포함되지 않습니다. Windows 설치 마법사 소스는 [`installer/nsis/`](installer/nsis/)에 있습니다. [源码说明.md](源码说明.md)와 [Windows 설치 안내](docs/windows-install.md)를 보세요.
 
-```bash
 
 ## 기술 스택
 
