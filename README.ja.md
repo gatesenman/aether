@@ -24,6 +24,8 @@
 ./install.sh
 install.bat
 
+```
+
 ## スクリーンショット
 
 ![Aether IDE（エディター、ライブプレビュー、アシスタント）](docs/screenshots/v04-aether-ide.png)
@@ -56,7 +58,6 @@ install.bat
 
 ソースはリポジトリのルートにあります。本リポジトリに事前構築のインストーラーは含まれません。Windows セットアップウィザードのソースは [`installer/nsis/`](installer/nsis/) にあります。[源码说明.md](源码说明.md) と [Windows インストール説明](docs/windows-install.md) を参照してください。
 
-```bash
 
 ## 技術スタック
 

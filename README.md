@@ -24,6 +24,8 @@ Source is at the repository root. This repository does not include prebuilt inst
 ./install.sh
 install.bat
 
+```
+
 ## Screenshots
 
 ![Aether IDE with editor, live preview, and assistant](docs/screenshots/v04-aether-ide.png)
@@ -56,7 +58,6 @@ install.bat
 
 Source is at the repository root. This repository does not include prebuilt installers. The Windows setup wizard source is in [`installer/nsis/`](installer/nsis/); see [源码说明.md](源码说明.md) and [Windows 安装说明](docs/windows-install.md).
 
-```bash
 
 ## Tech stack
 
