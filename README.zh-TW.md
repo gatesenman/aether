@@ -26,7 +26,7 @@ Aether 語言 — 人與智能體共用的編程語言、運行時與 IDE / A pr
 
 - 一份 `.ae` 源碼覆蓋類型、泛型、閉包、代數資料類型、模式匹配、異常、並行與效果系統。
 - 面向智能體的工具鏈：JSON IR、結構化診斷、結構化補丁協議，以及 MCP 接入（`aether mcp`）和 `aether agents -w` 生成 AGENTS.md。
-- Web IDE「Aether Studio」與 VS Code 擴展，支持人機協作編輯。
+- Web IDE「Aether Studio」與 VS Code 擴充，支持人機協作編輯。
 - 0.6.0 新增：57 個錯誤碼中文說明（`aether explain` / `aether errors`）、`aether migrate` 資料遷移、OpenAPI 3.1 匯出（`aether openapi`）。
 - 可選原生 Go 運行時（`native/`），不必依賴瀏覽器。
 
@@ -34,7 +34,7 @@ Aether 語言 — 人與智能體共用的編程語言、運行時與 IDE / A pr
 
 - 語言與 Python 工具鏈（需 Python 3.9+）
 - 原生運行時：Go 1.26+
-- 編輯器：VS Code 擴展與 Web IDE
+- 編輯器：VS Code 擴充與 Web IDE
 
 ## 安裝
 
@@ -45,7 +45,7 @@ Aether 語言 — 人與智能體共用的編程語言、運行時與 IDE / A pr
 
 - 語言與 Python 工具鏈（需 Python 3.9+）
 - 原生運行時：Go 1.26+
-- 編輯器：VS Code 擴展與 Web IDE
+- 編輯器：VS Code 擴充與 Web IDE
 
 ## 貢獻
 
