@@ -58,7 +58,6 @@ install.bat
 
 El código está en la raíz del repositorio. Este repositorio no incluye instaladores precompilados. El código del asistente de instalación de Windows está en [`installer/nsis/`](installer/nsis/); véase [源码说明.md](源码说明.md) y [instrucciones de instalación de Windows](docs/windows-install.md).
 
-
 ## Stack tecnológico
 
 - Lenguaje y cadena de herramientas Python (se requiere Python 3.9+)
@@ -83,8 +82,3 @@ Este repositorio no incluye un archivo LICENSE, por lo que la licencia no está 
 ```bash
 curl -s https://api.github.com/repos/gatesenman/aether/releases/latest | python3 -c "import sys,json; d=json.load(sys.stdin); print(d.get('tag_name'), d.get('html_url'))"
 ```
-
-## 版权说明
-
-Copyright © 2026 gaosichun540（ken · https://x.com/gaosichun540）
-
