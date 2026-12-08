@@ -58,7 +58,6 @@ install.bat
 
 Исходный код в корне репозитория. В этом репозитории заранее собранных установщиков нет. Исходники мастера установки Windows находятся в [`installer/nsis/`](installer/nsis/); см. [源码说明.md](源码说明.md) и [инструкции по установке в Windows](docs/windows-install.md).
 
-
 ## Технологии
 
 - Язык и набор инструментов Python (требуется Python 3.9+)
@@ -83,8 +82,3 @@ install.bat
 ```bash
 curl -s https://api.github.com/repos/gatesenman/aether/releases/latest | python3 -c "import sys,json; d=json.load(sys.stdin); print(d.get('tag_name'), d.get('html_url'))"
 ```
-
-## 版权说明
-
-Copyright © 2026 gaosichun540（ken · https://x.com/gaosichun540）
-
