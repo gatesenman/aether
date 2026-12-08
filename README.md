@@ -58,7 +58,6 @@ install.bat
 
 Source is at the repository root. This repository does not include prebuilt installers. The Windows setup wizard source is in [`installer/nsis/`](installer/nsis/); see [源码说明.md](源码说明.md) and [Windows 安装说明](docs/windows-install.md).
 
-
 ## Tech stack
 
 - Language and Python toolchain (requires Python 3.9+)
@@ -87,8 +86,3 @@ This project is licensed under the MIT license. See the [LICENSE](LICENSE) file 
 ```bash
 curl -s https://api.github.com/repos/gatesenman/aether/releases/latest | python3 -c "import sys,json; d=json.load(sys.stdin); print(d.get('tag_name'), d.get('html_url'))"
 ```
-
-## 版权说明
-
-Copyright © 2026 gaosichun540（ken · https://x.com/gaosichun540）
-
