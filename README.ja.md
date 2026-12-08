@@ -58,7 +58,6 @@ install.bat
 
 ソースはリポジトリのルートにあります。本リポジトリに事前構築のインストーラーは含まれません。Windows セットアップウィザードのソースは [`installer/nsis/`](installer/nsis/) にあります。[源码说明.md](源码说明.md) と [Windows インストール説明](docs/windows-install.md) を参照してください。
 
-
 ## 技術スタック
 
 - 言語と Python ツールチェーン（Python 3.9 以上が必要）
@@ -83,8 +82,3 @@ Issue とプルリクエストを歓迎します。詳細は [CONTRIBUTING.md](C
 ```bash
 curl -s https://api.github.com/repos/gatesenman/aether/releases/latest | python3 -c "import sys,json; d=json.load(sys.stdin); print(d.get('tag_name'), d.get('html_url'))"
 ```
-
-## 版权说明
-
-Copyright © 2026 gaosichun540（ken · https://x.com/gaosichun540）
-
