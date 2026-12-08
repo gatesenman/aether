@@ -58,7 +58,6 @@ install.bat
 
 Les sources sont à la racine du dépôt. Ce dépôt ne contient pas d'installeurs préconstruits. Les sources de l'assistant d'installation Windows sont dans [`installer/nsis/`](installer/nsis/) ; voir [源码说明.md](源码说明.md) et [instructions d'installation Windows](docs/windows-install.md).
 
-
 ## Pile technique
 
 - Langage et chaîne d'outils Python (Python 3.9+ requis)
@@ -83,8 +82,3 @@ Ce dépôt n'inclut pas de fichier LICENSE ; la licence n'est donc pas spécifi�
 ```bash
 curl -s https://api.github.com/repos/gatesenman/aether/releases/latest | python3 -c "import sys,json; d=json.load(sys.stdin); print(d.get('tag_name'), d.get('html_url'))"
 ```
-
-## 版权说明
-
-Copyright © 2026 gaosichun540（ken · https://x.com/gaosichun540）
-

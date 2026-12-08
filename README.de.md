@@ -58,7 +58,6 @@ install.bat
 
 Der Quellcode liegt im Wurzelverzeichnis des Repositories. Dieses Repository enthält keine vorgefertigten Installer. Der Quellcode des Windows-Setup-Assistenten liegt in [`installer/nsis/`](installer/nsis/); siehe [源码说明.md](源码说明.md) und [Windows-Installationshinweise](docs/windows-install.md).
 
-
 ## Technik
 
 - Sprache und Python-Werkzeugkette (Python 3.9+ erforderlich)
@@ -83,8 +82,3 @@ Dieses Repository enthält keine LICENSE-Datei; die Lizenz ist daher nicht angeg
 ```bash
 curl -s https://api.github.com/repos/gatesenman/aether/releases/latest | python3 -c "import sys,json; d=json.load(sys.stdin); print(d.get('tag_name'), d.get('html_url'))"
 ```
-
-## 版权说明
-
-Copyright © 2026 gaosichun540（ken · https://x.com/gaosichun540）
-

@@ -40,7 +40,6 @@ Aether 语言 — 人与智能体共用的编程语言、运行时与 IDE / A pr
 
 源码位于仓库根目录。本仓库不包含预编译安装包；Windows 图形安装向导源码在 [`installer/nsis/`](installer/nsis/)，说明见 [源码说明.md](源码说明.md) 与 [Windows 安装说明](docs/windows-install.md)。
 
-
 ## 技术栈
 
 - 语言与 Python 工具链（需 Python 3.9+）
@@ -69,8 +68,3 @@ Aether 语言 — 人与智能体共用的编程语言、运行时与 IDE / A pr
 ```bash
 curl -s https://api.github.com/repos/gatesenman/aether/releases/latest | python3 -c "import sys,json; d=json.load(sys.stdin); print(d.get('tag_name'), d.get('html_url'))"
 ```
-
-## 版权说明
-
-Copyright © 2026 gaosichun540（ken · https://x.com/gaosichun540）
-
