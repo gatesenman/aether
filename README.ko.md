@@ -58,7 +58,6 @@ install.bat
 
 소스는 저장소 루트에 있습니다. 이 저장소에는 미리 빌드된 설치 프로그램이 포함되지 않습니다. Windows 설치 마법사 소스는 [`installer/nsis/`](installer/nsis/)에 있습니다. [源码说明.md](源码说明.md)와 [Windows 설치 안내](docs/windows-install.md)를 보세요.
 
-
 ## 기술 스택
 
 - 언어와 Python 도구 모음(Python 3.9 이상 필요)
@@ -83,8 +82,3 @@ install.bat
 ```bash
 curl -s https://api.github.com/repos/gatesenman/aether/releases/latest | python3 -c "import sys,json; d=json.load(sys.stdin); print(d.get('tag_name'), d.get('html_url'))"
 ```
-
-## 版权说明
-
-Copyright © 2026 gaosichun540（ken · https://x.com/gaosichun540）
-
